@@ -1,0 +1,982 @@
+/* ==========================================================
+   SHRED FOUNDATION & COMPONENT UTILITIES (ZERO OVERRIDES)
+   ========================================================== */
+
+/* 1. Global Icon Sizing Safeguards - Prevent any SVG blow-up */
+.fi-sidebar-item-icon {
+    width: 19px !important;
+    height: 19px !important;
+    min-width: 19px !important;
+    min-height: 19px !important;
+    max-width: 19px !important;
+    max-height: 19px !important;
+    flex-shrink: 0 !important;
+}
+
+.ss-page-heading-icon svg {
+    width: 20px !important;
+    height: 20px !important;
+    min-width: 20px !important;
+    min-height: 20px !important;
+    max-width: 20px !important;
+    max-height: 20px !important;
+    display: block !important;
+}
+
+.fi-ta-header-cell svg,
+.fi-ta-actions-cell svg,
+.fi-btn-icon {
+    max-width: 18px !important;
+    max-height: 18px !important;
+}
+
+.ss-sidebar-bow-icon svg {
+    width: 36px !important;
+    height: 28px !important;
+    display: block !important;
+}
+
+/* 2. Topbar Page Title & Breadcrumb */
+.ss-page-title {
+    display: inline-flex !important;
+    align-items: center !important;
+    margin-left: 0.75rem !important;
+}
+
+/* Hide duplicate / overlapping brand logo in topbar on desktop */
+@media (min-width: 1024px) {
+    .fi-topbar .fi-logo,
+    .fi-topbar-start > a > .fi-logo,
+    .fi-topbar-start > .fi-logo {
+        display: none !important;
+    }
+}
+
+/* Sidebar Collapse & Expand Dynamic Transitions & Alignment */
+@media (min-width: 1024px) {
+    .fi-sidebar.fi-sidebar-open {
+        width: 15rem !important;
+        transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    }
+
+    .fi-sidebar:not(.fi-sidebar-open) {
+        width: 5rem !important;
+        min-width: 5rem !important;
+        max-width: 5rem !important;
+        transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    }
+
+    .fi-sidebar:not(.fi-sidebar-open) .fi-sidebar-nav {
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+
+    .fi-sidebar:not(.fi-sidebar-open) .fi-sidebar-item-btn {
+        justify-content: center !important;
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+
+    .fi-sidebar:not(.fi-sidebar-open) .fi-sidebar-item-icon {
+        margin-inline-end: 0 !important;
+        margin-inline-start: 0 !important;
+    }
+
+    .fi-sidebar:not(.fi-sidebar-open) .fi-sidebar-group-label,
+    .fi-sidebar:not(.fi-sidebar-open) .fi-sidebar-item-label,
+    .fi-sidebar:not(.fi-sidebar-open) .fi-sidebar-header-logo-ctn {
+        display: none !important;
+    }
+
+    .fi-sidebar:not(.fi-sidebar-open) .fi-sidebar-header-ctn {
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+
+    .fi-sidebar:not(.fi-sidebar-open) .fi-sidebar-header {
+        justify-content: center !important;
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+}
+
+.ss-page-title-list {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ss-page-title-parent {
+    color: #64748b;
+}
+
+.ss-page-title-separator {
+    color: #cbd5e1;
+    font-weight: 300;
+}
+
+.ss-page-title-current {
+    font-weight: 600;
+}
+
+/* 3. Topbar Theme Switcher Dropdown */
+.ss-theme-topbar-dropdown {
+    position: relative;
+    z-index: 40;
+}
+
+/* 4. Footer */
+.ss-admin-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    font-size: 0.75rem;
+    color: #94a3b8;
+    text-align: center;
+}
+
+/* 5. Compact List Pages & Uniform Image Thumbnails */
+.ss-product-cell {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.75rem !important;
+    vertical-align: middle !important;
+    max-width: 100% !important;
+}
+
+.ss-product-cell-img-wrap {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    max-width: 40px !important;
+    min-height: 40px !important;
+    max-height: 40px !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    flex-shrink: 0 !important;
+    background: #f1f5f9;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.ss-product-cell-img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+.ss-product-cell-img-fallback {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #f1f5f9;
+    color: #94a3b8;
+}
+
+.ss-product-cell-name {
+    font-size: 0.8125rem !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+    max-width: 260px !important;
+}
+
+/* Blogs, Journal Categories & Generic Table Image Column Wrappers */
+.ss-table-img-wrap {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    max-width: 40px !important;
+    min-height: 40px !important;
+    max-height: 40px !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    background: #f1f5f9;
+}
+
+.ss-table-img-round {
+    border-radius: 50% !important;
+}
+
+.ss-table-img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+.ss-table-img-empty {
+    font-size: 0.75rem !important;
+    color: #94a3b8 !important;
+    font-style: italic !important;
+}
+
+/* Universal compact boundary for any Filament native ImageColumn or table image */
+.fi-ta-image,
+.fi-ta-image img,
+.fi-ta-cell-image img,
+.fi-ta-cell img {
+    max-width: 40px !important;
+    max-height: 40px !important;
+    width: 40px !important;
+    height: 40px !important;
+    object-fit: cover !important;
+    border-radius: 8px !important;
+    display: inline-block !important;
+}
+
+/* Compact Table Rows in List Pages */
+.fi-ta-row td,
+.fi-ta-cell {
+    padding-top: 0.45rem !important;
+    padding-bottom: 0.45rem !important;
+}
+
+/* 6. Vertical Right Slide-Over Drawers (Global Foundation - Auto Height, Zero Bottom Void) */
+.fi-modal-slide-over > .fi-modal-window-ctn > .fi-modal-window {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: 100dvh !important;
+    margin-bottom: auto !important;
+    box-shadow: -10px 0 35px rgba(0, 0, 0, 0.15) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    border-bottom-left-radius: 1.25rem !important;
+    overflow: hidden !important;
+}
+
+.fi-modal-slide-over .fi-modal-header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 20 !important;
+    flex-shrink: 0 !important;
+}
+
+.fi-modal-slide-over .fi-modal-content {
+    flex: 0 1 auto !important;
+    max-height: calc(100dvh - 8.5rem) !important;
+    overflow-y: auto !important;
+    padding: 1.5rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.fi-modal-slide-over .fi-modal-footer {
+    position: relative !important;
+    bottom: auto !important;
+    z-index: 10 !important;
+    flex-shrink: 0 !important;
+    width: 100% !important;
+}
+
+/* Modal and slide-over content, forms, and root schemas must utilize 100% width */
+.fi-modal-content,
+.fi-modal-content > form,
+.fi-modal-content > div,
+.fi-modal-content > .fi-sc,
+.fi-modal-content form > .fi-sc,
+.fi-modal-slide-over .fi-modal-content,
+.fi-modal-slide-over .fi-modal-content > form,
+.fi-modal-slide-over .fi-modal-content > div,
+.fi-modal-slide-over .fi-modal-content > .fi-sc,
+.fi-modal-slide-over .fi-modal-content form > .fi-sc {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* Force all top-level sections in modals and slide-overs to span all grid columns (no blank space) */
+.fi-modal .fi-section,
+.fi-modal-window .fi-section,
+.fi-modal-slide-over .fi-section,
+.fi-modal-content .fi-section {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* Section header and content container expansion */
+.fi-modal .fi-section-header,
+.fi-modal .fi-section-content,
+.fi-modal-slide-over .fi-section-header,
+.fi-modal-slide-over .fi-section-content,
+.fi-modal-window .fi-section-header,
+.fi-modal-window .fi-section-content {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.fi-modal .fi-section-content > .fi-sc,
+.fi-modal-slide-over .fi-section-content > .fi-sc,
+.fi-modal-window .fi-section-content > .fi-sc {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* On standard resource edit/create pages, ensure sections expand across all columns */
+.fi-page:not(.fi-resource-list-records-page) .fi-section {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.fi-page:not(.fi-resource-list-records-page) .fi-section-content {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* 7. View Switcher Component (Grid / Card / Table / List) */
+.ss-content-view-switcher {
+    transition: all 0.2s ease;
+}
+
+.ss-content-view-button {
+    cursor: pointer;
+}
+
+/* Card / Grid View Transformations */
+html.ss-card-view .fi-ta-ctn .fi-ta-content-ctn > table,
+html.ss-card-view .fi-ta-ctn table {
+    display: block !important;
+    width: 100% !important;
+}
+
+html.ss-card-view .fi-ta-ctn thead {
+    display: none !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)) !important;
+    gap: 1.25rem !important;
+    padding: 1.25rem !important;
+    background: transparent !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr {
+    display: flex !important;
+    flex-direction: column !important;
+    border-radius: 1.125rem !important;
+    border: 1px solid rgba(226, 232, 240, 0.85) !important;
+    border-top: 4px solid #E11D48 !important;
+    background: linear-gradient(180deg, #ffffff 0%, #FAFAFC 100%) !important;
+    padding: 1.25rem !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04) !important;
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    position: relative !important;
+}
+
+/* Multi-color alternating luxury top accents for grid cards */
+html.ss-card-view .fi-ta-ctn tbody tr:nth-child(6n+1) { border-top-color: #E11D48 !important; } /* Rose */
+html.ss-card-view .fi-ta-ctn tbody tr:nth-child(6n+2) { border-top-color: #4F46E5 !important; } /* Indigo */
+html.ss-card-view .fi-ta-ctn tbody tr:nth-child(6n+3) { border-top-color: #0D9488 !important; } /* Teal */
+html.ss-card-view .fi-ta-ctn tbody tr:nth-child(6n+4) { border-top-color: #D97706 !important; } /* Amber */
+html.ss-card-view .fi-ta-ctn tbody tr:nth-child(6n+5) { border-top-color: #7C3AED !important; } /* Violet */
+html.ss-card-view .fi-ta-ctn tbody tr:nth-child(6n+6) { border-top-color: #059669 !important; } /* Emerald */
+
+html.ss-card-view .fi-ta-ctn tbody tr:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Card image / thumbnail styling in grid view */
+html.ss-card-view .fi-ta-image,
+html.ss-card-view .fi-ta-image img,
+html.ss-card-view .fi-ta-cell-image img {
+    width: 52px !important;
+    height: 52px !important;
+    min-width: 52px !important;
+    max-width: 52px !important;
+    min-height: 52px !important;
+    max-height: 52px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+    background: #FFF1F4 !important;
+    object-fit: cover !important;
+}
+
+/* Card view cell spacing and layout */
+html.ss-card-view .fi-ta-ctn tbody tr td {
+    display: block !important;
+    padding: 0.35rem 0 !important;
+    border: none !important;
+}
+
+html.ss-card-view .fi-ta-actions-cell {
+    margin-top: auto !important;
+    padding-top: 0.75rem !important;
+    border-top: 1px solid #F1F5F9 !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    gap: 0.5rem !important;
+}
+
+/* CMS Policy Cards Static Luxury Accent Colors */
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-policy-card {
+    border-top-width: 4px !important;
+    position: relative !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-terms-and-conditions,
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-terms-conditions {
+    border-top-color: #111111 !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-privacy-policy {
+    border-top-color: #4F46E5 !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-shipping-and-delivery-policy {
+    border-top-color: #0D9488 !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-return-and-refund-policy {
+    border-top-color: #059669 !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-cancellation-policy {
+    border-top-color: #D97706 !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-grievance-redressal-policy {
+    border-top-color: #7C3AED !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-risk-factor-policy {
+    border-top-color: #DC2626 !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr.ss-cms-cookie-policy {
+    border-top-color: #0284C7 !important;
+}
+
+html.ss-card-view .fi-ta-ctn tbody tr td {
+    display: block !important;
+    padding: 0.4rem 0 !important;
+    border: none !important;
+}
+
+html.ss-card-view .ss-product-cell {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.75rem !important;
+    margin-bottom: 0.5rem !important;
+}
+
+html.ss-card-view .ss-product-cell-img-wrap,
+html.ss-card-view .ss-table-img-wrap,
+html.ss-card-view .fi-ta-image img {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+    max-width: 48px !important;
+    min-height: 48px !important;
+    max-height: 48px !important;
+    border-radius: 10px !important;
+}
+
+html.ss-card-view .ss-product-cell-img,
+html.ss-card-view .ss-table-img {
+    max-width: 48px !important;
+    max-height: 48px !important;
+}
+
+/* Compact Horizontal List View */
+html.ss-list-view .ss-product-cell-img-wrap,
+html.ss-list-view .ss-table-img-wrap,
+html.ss-list-view .fi-ta-image img {
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+    max-width: 32px !important;
+    min-height: 32px !important;
+    max-height: 32px !important;
+    border-radius: 6px !important;
+}
+
+html.ss-list-view .ss-product-cell-img,
+html.ss-list-view .ss-table-img {
+    max-width: 32px !important;
+    max-height: 32px !important;
+}
+
+html.ss-list-view .fi-ta-cell,
+html.ss-list-view .fi-ta-row td {
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
+    font-size: 0.8125rem !important;
+}
+
+/* ==========================================================
+   FIXED STICKY BOTTOM FOOTER PAGINATION & BODY-ONLY SCROLLING
+   Table/Grid body scrolls independently; pagination stays fixed at bottom
+   ========================================================== */
+
+.fi-ta-ctn {
+    display: flex !important;
+    flex-direction: column !important;
+    max-height: calc(100vh - 12.5rem) !important;
+    background: #ffffff !important;
+    border-radius: 1rem !important;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04) !important;
+    border: 1px solid rgba(226, 232, 240, 0.9) !important;
+    overflow: hidden !important;
+    position: relative !important;
+}
+
+.fi-ta-main {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+}
+
+.fi-ta-header-ctn {
+    flex-shrink: 0 !important;
+}
+
+/* Actual Filament table content container: scrolls independently */
+.fi-ta-content-ctn {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+}
+
+/* Keep ONLY the main heading in all admin panel headers; eliminate subtitle paragraphs and breadcrumbs */
+.fi-breadcrumbs,
+.fi-header-subheading {
+    display: none !important;
+}
+
+/* Dedicated pinned bottom footer pagination */
+.fi-pagination,
+.fi-ta-main > .fi-pagination,
+.fi-ta-ctn .fi-pagination {
+    flex-shrink: 0 !important;
+    position: sticky !important;
+    bottom: 0 !important;
+    z-index: 25 !important;
+    background: #ffffff !important;
+    border-top: 1px solid #E2E8F0 !important;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.03) !important;
+    padding: 0.65rem 1.25rem !important;
+    margin-top: auto !important;
+}
+
+/* Sticky Column Headers when Table Body Scrolls */
+.fi-ta-table thead,
+.fi-ta-table thead tr,
+.fi-ta-header-cell {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 10 !important;
+    background: #F8FAFC !important;
+}
+
+/* In Card / Grid View: Body scrolls smoothly while pagination stays anchored */
+html.ss-card-view .fi-ta-ctn {
+    max-height: calc(100vh - 12.5rem) !important;
+    background: #FAFAFC !important;
+}
+
+html.ss-card-view .fi-ta-content-ctn {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    background: #FAFAFC !important;
+}
+
+html.ss-card-view .fi-pagination,
+html.ss-card-view .fi-ta-main > .fi-pagination {
+    position: sticky !important;
+    bottom: 0 !important;
+    z-index: 25 !important;
+    background: #ffffff !important;
+    border-top: 1px solid #E2E8F0 !important;
+}
+
+/* Enhanced Creative List Views (Clean contrast & soft blush hover) */
+.fi-ta-header-cell {
+    background: linear-gradient(180deg, #F8FAFC 0%, #F1F5F9 100%) !important;
+    font-weight: 700 !important;
+    font-size: 0.75rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    color: #475569 !important;
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+    border-bottom: 2px solid #E2E8F0 !important;
+}
+
+.fi-ta-row:nth-child(even) {
+    background-color: #FAFAFC;
+}
+
+.fi-ta-row:hover {
+    background-color: #FFF5F7 !important;
+    transition: background-color 0.15s ease-in-out;
+}
+
+/* Ensure Filament main container renders smoothly */
+.fi-main-ctn {
+    opacity: 1 !important;
+}
+
+/* ==========================================================
+   Top Form Actions Bar (Sticky & Top Positioned)
+   Eliminates scrolling down to save changes on long forms
+   ========================================================== */
+
+form.fi-sc-form {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+form.fi-sc-form > .fi-sc:last-child {
+    order: -1 !important;
+    position: sticky !important;
+    top: 4.25rem !important;
+    z-index: 25 !important;
+    margin-bottom: 1.25rem !important;
+    padding: 0.75rem 1.25rem !important;
+    border-radius: 0.875rem !important;
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1px solid #E2E8F0 !important;
+    box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.06), 0 2px 4px -1px rgba(0, 0, 0, 0.04) !important;
+    transition: all 0.2s ease !important;
+}
+
+form.fi-sc-form > .fi-sc:last-child .fi-ac {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.75rem !important;
+    justify-content: flex-start !important;
+}
+
+/* ==========================================================
+   Sign In / Auth Page Layout & Bottom Submit Button
+   Ensures Sign In button is at the bottom of the card only
+   and colors are consistent across all browsers
+   ========================================================== */
+
+.fi-simple-layout {
+    background-color: #FAF7F5 !important;
+}
+
+.fi-simple-main-ctn .fi-simple-main {
+    background: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 1.25rem !important;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.03) !important;
+}
+
+.fi-simple-layout .ss-brand-title,
+.fi-simple-page .ss-brand-title {
+    color: #1E293B !important;
+}
+
+.fi-simple-layout .ss-brand-subtitle,
+.fi-simple-page .ss-brand-subtitle {
+    color: #1F4D1A !important;
+}
+
+/* Auth / Login page: place Sign in button strictly at the bottom */
+.fi-simple-page form.fi-sc-form > .fi-sc:last-child,
+.fi-simple-layout form.fi-sc-form > .fi-sc:last-child {
+    order: 99 !important;
+    position: static !important;
+    top: auto !important;
+    margin-bottom: 0 !important;
+    margin-top: 1.5rem !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+}
+
+.fi-simple-page form.fi-sc-form > .fi-sc:last-child .fi-ac,
+.fi-simple-layout form.fi-sc-form > .fi-sc:last-child .fi-ac {
+    justify-content: stretch !important;
+    width: 100% !important;
+}
+
+.fi-simple-page form.fi-sc-form > .fi-sc:last-child button[type="submit"],
+.fi-simple-layout form.fi-sc-form > .fi-sc:last-child button[type="submit"] {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    padding-top: 0.65rem !important;
+    padding-bottom: 0.65rem !important;
+    font-size: 0.95rem !important;
+    font-weight: 600 !important;
+    border-radius: 0.75rem !important;
+    background-color: #111111 !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    box-shadow: 0 2px 8px -1px rgba(0, 0, 0, 0.25) !important;
+}
+
+.fi-simple-page form.fi-sc-form > .fi-sc:last-child button[type="submit"]:hover,
+.fi-simple-layout form.fi-sc-form > .fi-sc:last-child button[type="submit"]:hover {
+    background-color: #1F4D1A !important;
+}
+
+/* ==========================================================
+   CMS Pages - Quick Policy Links Component
+   ========================================================== */
+
+.ss-cms-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+}
+
+.ss-quick-links-card {
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: all 0.2s ease-in-out;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+    margin-top: 0.5rem;
+}
+
+.ss-quick-links-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.ss-quick-links-header-left {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+}
+
+.ss-quick-links-icon-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.375rem;
+    height: 2.375rem;
+    border-radius: 0.625rem;
+    background: #f1f5f9;
+    color: #475569;
+    flex-shrink: 0;
+}
+
+.ss-quick-links-title-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+}
+
+.ss-quick-links-title-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.ss-quick-links-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+    color: #0f172a;
+    margin: 0;
+}
+
+.ss-quick-links-count-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.125rem 0.5rem;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.ss-quick-links-subtitle {
+    font-size: 0.75rem;
+    color: #64748b;
+    margin: 0;
+}
+
+.ss-quick-links-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+}
+
+.ss-quick-links-toggle-btn:hover {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+.ss-quick-links-body {
+    padding: 1.25rem;
+}
+
+.ss-quick-links-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 0.875rem;
+}
+
+@media (min-width: 640px) {
+    .ss-quick-links-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .ss-quick-links-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.ss-quick-link-tile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.875rem 1rem;
+    border-radius: 0.75rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    text-decoration: none !important;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ss-quick-link-tile:hover {
+    background: #ffffff;
+    border-color: #cbd5e1;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.06);
+}
+
+.ss-ql-tile-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-width: 0;
+    flex: 1;
+}
+
+.ss-ql-tile-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.125rem;
+    height: 2.125rem;
+    border-radius: 0.5rem;
+    background: #f1f5f9;
+    color: #475569;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+.ss-quick-link-tile:hover .ss-ql-tile-icon {
+    transform: scale(1.05);
+}
+
+.ss-ql-text-wrap {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    flex: 1;
+}
+
+.ss-ql-name {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #0f172a;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.15;
+}
+
+.ss-ql-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.25rem;
+}
+
+.ss-ql-status-dot {
+    width: 0.375rem;
+    height: 0.375rem;
+    border-radius: 9999px;
+    flex-shrink: 0;
+}
+
+.ss-ql-status-dot.is-published {
+    background: #10b981;
+    box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+.ss-ql-status-dot.is-draft {
+    background: #f59e0b;
+    box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+}
+
+.ss-ql-status-text {
+    font-size: 0.6875rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.ss-ql-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+    flex-shrink: 0;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.ss-quick-link-tile:hover .ss-ql-arrow {
+    transform: translateX(3px);
+    color: #475569;
+}
+

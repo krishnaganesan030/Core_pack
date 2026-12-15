@@ -1,0 +1,646 @@
+/* ==========================================================
+   TEMPLATE 3: FUTURISTIC DARK COMMAND CENTER (GLASS)
+   Next-Generation E-commerce Analytics & Telemetry Control Center
+   Midnight & Graphite Surfaces, Translucent Cyber-Glass, Cyan Glows
+   ========================================================== */
+
+:root {
+    --ss-glass-void: #070B14;
+    --ss-glass-surface: rgba(15, 23, 42, 0.85);
+    --ss-glass-panel: rgba(11, 17, 32, 0.95);
+    --ss-glass-border: rgba(6, 182, 212, 0.25);
+    --ss-glass-border-bright: rgba(6, 182, 212, 0.5);
+    --ss-glass-cyan: #06B6D4;
+    --ss-glass-cyan-light: #22D3EE;
+    --ss-glass-cyan-glow: rgba(6, 182, 212, 0.35);
+    --ss-glass-teal: #14B8A6;
+    --ss-glass-text-bright: #F8FAFC;
+    --ss-glass-text-secondary: #E2E8F0;
+    --ss-glass-text-muted: #94A3B8;
+    --ss-glass-text-dim: #64748B;
+}
+
+/* 1. Global Dark Canvas */
+html.ss-theme-glass .fi-body {
+    background-color: var(--ss-glass-void) !important;
+    color: var(--ss-glass-text-bright) !important;
+    font-family: 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+}
+
+html.ss-theme-glass .fi-main {
+    background-color: transparent !important;
+}
+
+/* 2. Cybernetic Translucent Glass Sidebar */
+html.ss-theme-glass .fi-sidebar {
+    background: var(--ss-glass-panel) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border-right: 1px solid var(--ss-glass-border) !important;
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.5) !important;
+}
+
+html.ss-theme-glass .fi-sidebar.fi-sidebar-open {
+    width: 15.5rem !important;
+}
+
+html.ss-theme-glass .fi-sidebar:not(.fi-sidebar-open) {
+    width: 5rem !important;
+    min-width: 5rem !important;
+    max-width: 5rem !important;
+}
+
+html.ss-theme-glass .fi-sidebar-header {
+    border-bottom: 1px solid var(--ss-glass-border) !important;
+    padding: 1rem 1.25rem !important;
+    background: rgba(6, 182, 212, 0.04) !important;
+}
+
+html.ss-theme-glass .fi-sidebar-nav {
+    padding: 1rem 0.75rem 2rem !important;
+}
+
+html.ss-theme-glass .fi-sidebar-group-label {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 0.6875rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: var(--ss-glass-cyan) !important;
+    padding-inline: 0.75rem !important;
+    margin-top: 1.125rem !important;
+    margin-bottom: 0.35rem !important;
+    border-top: 1px dashed rgba(6, 182, 212, 0.18) !important;
+    padding-top: 0.75rem !important;
+}
+
+html.ss-theme-glass .fi-sidebar-item-btn {
+    border-radius: 8px !important;
+    margin-inline: 0.25rem !important;
+    padding: 0.55rem 0.75rem !important;
+    color: var(--ss-glass-text-secondary) !important;
+    font-size: 0.8125rem !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+}
+
+html.ss-theme-glass .fi-sidebar-item-label {
+    color: var(--ss-glass-text-secondary) !important;
+    font-size: 0.8125rem !important;
+}
+
+html.ss-theme-glass .fi-sidebar-item-icon {
+    color: var(--ss-glass-cyan) !important;
+}
+
+html.ss-theme-glass .fi-sidebar-item-btn:hover {
+    background: rgba(6, 182, 212, 0.1) !important;
+    color: var(--ss-glass-text-bright) !important;
+}
+
+/* Active Navigation Item (Luminous Neon Cyan Border & Glow) */
+html.ss-theme-glass .fi-sidebar-item.fi-active .fi-sidebar-item-btn {
+    background: rgba(6, 182, 212, 0.15) !important;
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+    border-left: 3px solid var(--ss-glass-cyan) !important;
+    box-shadow: inset 2px 0 12px rgba(6, 182, 212, 0.25), 0 0 15px rgba(6, 182, 212, 0.15) !important;
+}
+
+html.ss-theme-glass .fi-sidebar-item.fi-active .fi-sidebar-item-icon,
+html.ss-theme-glass .fi-sidebar-item.fi-active .fi-sidebar-item-label {
+    color: #FFFFFF !important;
+}
+
+/* 3. Floating Translucent Topbar */
+html.ss-theme-glass .fi-topbar {
+    background: rgba(11, 17, 32, 0.88) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border-bottom: 1px solid var(--ss-glass-border) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+html.ss-theme-glass .fi-topbar-item,
+html.ss-theme-glass .ss-page-title-parent,
+html.ss-theme-glass .ss-page-title-current {
+    color: var(--ss-glass-text-bright) !important;
+}
+
+html.ss-theme-glass .ss-page-title-separator {
+    color: var(--ss-glass-cyan) !important;
+}
+
+/* 4. Page Headings, Subheadings & Breadcrumbs */
+html.ss-theme-glass .fi-header-heading {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 1.625rem !important;
+    font-weight: 700 !important;
+    color: var(--ss-glass-text-bright) !important;
+    letter-spacing: -0.01em !important;
+}
+
+html.ss-theme-glass .fi-header-subheading {
+    color: var(--ss-glass-text-muted) !important;
+    font-size: 0.8125rem !important;
+}
+
+html.ss-theme-glass .fi-breadcrumbs-item-label {
+    color: var(--ss-glass-text-muted) !important;
+}
+
+html.ss-theme-glass .fi-breadcrumbs-item:last-child .fi-breadcrumbs-item-label {
+    color: var(--ss-glass-cyan) !important;
+    font-weight: 600 !important;
+}
+
+/* 5. TABLES - COMPREHENSIVE HIGH-CONTRAST DARK FIX */
+
+/* Table Shell Container */
+html.ss-theme-glass .fi-ta-ctn {
+    background: var(--ss-glass-surface) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border: 1px solid var(--ss-glass-border) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45) !important;
+    overflow: hidden !important;
+}
+
+/* Table Toolbar / Header Controls */
+html.ss-theme-glass .fi-ta-header-ctn {
+    background: rgba(11, 17, 32, 0.9) !important;
+    border-bottom: 1px solid var(--ss-glass-border) !important;
+    padding: 0.875rem 1rem !important;
+}
+
+/* Search Field */
+html.ss-theme-glass .fi-ta-search-field input,
+html.ss-theme-glass .fi-global-search-field input {
+    background: rgba(11, 17, 32, 0.85) !important;
+    border: 1px solid var(--ss-glass-border) !important;
+    color: var(--ss-glass-text-bright) !important;
+    border-radius: 8px !important;
+    padding: 0.5rem 0.75rem !important;
+}
+
+html.ss-theme-glass .fi-ta-search-field input::placeholder,
+html.ss-theme-glass .fi-global-search-field input::placeholder {
+    color: var(--ss-glass-text-muted) !important;
+}
+
+html.ss-theme-glass .fi-ta-search-field input:focus,
+html.ss-theme-glass .fi-global-search-field input:focus {
+    border-color: var(--ss-glass-cyan) !important;
+    box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.25) !important;
+}
+
+/* Table Header Row & Cells */
+html.ss-theme-glass .fi-ta-header-cell {
+    background: rgba(11, 17, 32, 0.95) !important;
+    color: var(--ss-glass-cyan) !important;
+    font-size: 0.6875rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.08em !important;
+    padding: 0.75rem 1rem !important;
+    border-bottom: 1px solid var(--ss-glass-border) !important;
+}
+
+html.ss-theme-glass .fi-ta-header-cell-label,
+html.ss-theme-glass .fi-ta-header-cell-label span,
+html.ss-theme-glass .fi-ta-header-cell-sort-icon {
+    color: var(--ss-glass-cyan) !important;
+}
+
+/* Table Rows & Borders */
+html.ss-theme-glass .fi-ta-row {
+    background-color: transparent !important;
+    border-bottom: 1px solid rgba(6, 182, 212, 0.1) !important;
+    transition: background-color 0.15s ease !important;
+}
+
+html.ss-theme-glass .fi-ta-row:hover {
+    background-color: rgba(6, 182, 212, 0.08) !important;
+}
+
+/* Striped or alternate rows */
+html.ss-theme-glass .fi-ta-row:nth-child(even) {
+    background-color: rgba(11, 17, 32, 0.3) !important;
+}
+
+/* ALL TEXT IN TABLE CELLS - HIGH CONTRAST LIGHT TEXT */
+html.ss-theme-glass .fi-ta-cell,
+html.ss-theme-glass .fi-ta-cell .fi-ta-text,
+html.ss-theme-glass .fi-ta-cell .fi-ta-text-item,
+html.ss-theme-glass .fi-ta-cell .fi-ta-text-item-label,
+html.ss-theme-glass .fi-ta-cell .fi-ta-col,
+html.ss-theme-glass .fi-ta-cell a,
+html.ss-theme-glass .fi-ta-cell span,
+html.ss-theme-glass .fi-ta-cell div {
+    color: var(--ss-glass-text-bright) !important;
+    font-size: 0.8125rem !important;
+}
+
+/* Specific Columns: Order Numbers, Email, Amounts, Dates */
+html.ss-theme-glass .fi-ta-cell-number,
+html.ss-theme-glass .fi-ta-cell-number .fi-ta-text-item {
+    font-family: 'JetBrains Mono', 'Fira Code', monospace !important;
+    font-weight: 600 !important;
+    color: var(--ss-glass-cyan-light) !important;
+}
+
+html.ss-theme-glass .fi-ta-cell-email,
+html.ss-theme-glass .fi-ta-cell-email .fi-ta-text-item {
+    color: var(--ss-glass-text-secondary) !important;
+}
+
+html.ss-theme-glass .fi-ta-cell-total-minor,
+html.ss-theme-glass .fi-ta-cell-tax-minor,
+html.ss-theme-glass .fi-ta-cell-price {
+    font-weight: 600 !important;
+    color: #38BDF8 !important;
+}
+
+html.ss-theme-glass .fi-ta-cell-created-at,
+html.ss-theme-glass .fi-ta-cell-date {
+    color: var(--ss-glass-text-muted) !important;
+}
+
+/* Action Icons (Edit, Delete, View, Download) */
+html.ss-theme-glass .fi-ta-actions .fi-icon-btn {
+    color: var(--ss-glass-cyan) !important;
+}
+
+html.ss-theme-glass .fi-ta-actions .fi-icon-btn:hover {
+    color: var(--ss-glass-cyan-light) !important;
+    background: rgba(6, 182, 212, 0.15) !important;
+}
+
+html.ss-theme-glass .fi-ta-actions .fi-color-danger {
+    color: #F87171 !important;
+}
+
+html.ss-theme-glass .fi-ta-actions .fi-color-danger:hover {
+    color: #EF4444 !important;
+    background: rgba(239, 68, 68, 0.15) !important;
+}
+
+/* Status Badges in Dark Glass */
+html.ss-theme-glass .fi-badge {
+    background: rgba(11, 17, 32, 0.9) !important;
+    border: 1px solid var(--ss-glass-border-bright) !important;
+    color: var(--ss-glass-cyan-light) !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+}
+
+html.ss-theme-glass .fi-badge span {
+    color: inherit !important;
+}
+
+html.ss-theme-glass .fi-badge.fi-color-success {
+    background: rgba(16, 185, 129, 0.15) !important;
+    border-color: rgba(16, 185, 129, 0.4) !important;
+    color: #34D399 !important;
+}
+
+html.ss-theme-glass .fi-badge.fi-color-danger {
+    background: rgba(239, 68, 68, 0.15) !important;
+    border-color: rgba(239, 68, 68, 0.4) !important;
+    color: #F87171 !important;
+}
+
+html.ss-theme-glass .fi-badge.fi-color-warning {
+    background: rgba(245, 158, 11, 0.15) !important;
+    border-color: rgba(245, 158, 11, 0.4) !important;
+    color: #FBBF24 !important;
+}
+
+/* Pagination */
+html.ss-theme-glass .fi-pagination,
+html.ss-theme-glass .fi-pagination-overview,
+html.ss-theme-glass .fi-pagination-record-count {
+    color: var(--ss-glass-text-muted) !important;
+}
+
+html.ss-theme-glass .fi-pagination-item-btn {
+    background: rgba(11, 17, 32, 0.8) !important;
+    border: 1px solid var(--ss-glass-border) !important;
+    color: var(--ss-glass-text-secondary) !important;
+    border-radius: 6px !important;
+}
+
+html.ss-theme-glass .fi-pagination-item-btn:hover {
+    background: rgba(6, 182, 212, 0.15) !important;
+    color: var(--ss-glass-text-bright) !important;
+    border-color: var(--ss-glass-cyan) !important;
+}
+
+html.ss-theme-glass .fi-pagination-records-per-page-select-ctn select {
+    background: rgba(11, 17, 32, 0.9) !important;
+    border: 1px solid var(--ss-glass-border) !important;
+    color: var(--ss-glass-text-bright) !important;
+    border-radius: 6px !important;
+}
+
+/* Empty State */
+html.ss-theme-glass .fi-ta-empty-state-heading,
+html.ss-theme-glass .fi-ta-empty-state-heading span {
+    color: var(--ss-glass-text-bright) !important;
+    font-weight: 600 !important;
+}
+
+html.ss-theme-glass .fi-ta-empty-state-description {
+    color: var(--ss-glass-text-muted) !important;
+}
+
+/* Filter Popovers & Triggers */
+html.ss-theme-glass .fi-ta-filter-indicators-btn,
+html.ss-theme-glass .fi-ta-filter-trigger-btn {
+    color: var(--ss-glass-cyan) !important;
+}
+
+html.ss-theme-glass .fi-dropdown-panel {
+    background: rgba(11, 17, 32, 0.98) !important;
+    backdrop-filter: blur(20px) !important;
+    border: 1px solid var(--ss-glass-border-bright) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6) !important;
+    border-radius: 10px !important;
+}
+
+html.ss-theme-glass .fi-dropdown-list-item-btn,
+html.ss-theme-glass .fi-dropdown-list-item-label {
+    color: var(--ss-glass-text-bright) !important;
+}
+
+html.ss-theme-glass .fi-dropdown-list-item-btn:hover {
+    background: rgba(6, 182, 212, 0.12) !important;
+    color: var(--ss-glass-cyan-light) !important;
+}
+
+/* 6. Form Inputs & Selects */
+html.ss-theme-glass .fi-fo-field-wrp-label span {
+    color: var(--ss-glass-text-bright) !important;
+    font-weight: 500 !important;
+}
+
+html.ss-theme-glass .fi-fo-field-wrp-helper-text {
+    color: var(--ss-glass-text-muted) !important;
+}
+
+html.ss-theme-glass .fi-input-wrp {
+    border-radius: 8px !important;
+    border: 1px solid var(--ss-glass-border) !important;
+    background-color: rgba(11, 17, 32, 0.9) !important;
+    color: var(--ss-glass-text-bright) !important;
+}
+
+html.ss-theme-glass .fi-input-wrp input,
+html.ss-theme-glass .fi-input-wrp textarea,
+html.ss-theme-glass .fi-input-wrp select {
+    color: var(--ss-glass-text-bright) !important;
+    background: transparent !important;
+}
+
+html.ss-theme-glass .fi-input-wrp input::placeholder,
+html.ss-theme-glass .fi-input-wrp textarea::placeholder {
+    color: var(--ss-glass-text-muted) !important;
+}
+
+html.ss-theme-glass .fi-input-wrp:focus-within {
+    border-color: var(--ss-glass-cyan) !important;
+    box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.3), 0 0 15px rgba(6, 182, 212, 0.2) !important;
+}
+
+/* 7. Dark Cyber Modals & Dialogs */
+html.ss-theme-glass .fi-modal-window {
+    border-radius: 14px !important;
+    border: 1px solid var(--ss-glass-border-bright) !important;
+    background: rgba(11, 17, 32, 0.98) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    box-shadow: 0 0 40px rgba(6, 182, 212, 0.25), 0 25px 50px rgba(0, 0, 0, 0.8) !important;
+}
+
+html.ss-theme-glass .fi-modal-header {
+    border-bottom: 1px solid var(--ss-glass-border) !important;
+    padding: 1.25rem 1.5rem !important;
+    background: rgba(6, 182, 212, 0.05) !important;
+}
+
+html.ss-theme-glass .fi-modal-heading {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 1.25rem !important;
+    font-weight: 700 !important;
+    color: var(--ss-glass-text-bright) !important;
+}
+
+html.ss-theme-glass .fi-modal-description {
+    color: var(--ss-glass-text-muted) !important;
+}
+
+html.ss-theme-glass .fi-modal-close-btn {
+    color: var(--ss-glass-text-muted) !important;
+}
+
+html.ss-theme-glass .fi-modal-close-btn:hover {
+    color: var(--ss-glass-text-bright) !important;
+}
+
+/* 8. Neon Glow Action Buttons */
+html.ss-theme-glass .fi-btn-color-primary {
+    background: var(--ss-glass-cyan) !important;
+    color: #070B14 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 0 16px rgba(6, 182, 212, 0.4) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.02em !important;
+    transition: all 0.2s ease !important;
+}
+
+html.ss-theme-glass .fi-btn-color-primary:hover {
+    background: #22D3EE !important;
+    box-shadow: 0 0 24px rgba(6, 182, 212, 0.6) !important;
+    transform: translateY(-1px) !important;
+}
+
+html.ss-theme-glass .fi-btn-color-gray {
+    background: rgba(11, 17, 32, 0.9) !important;
+    border: 1px solid var(--ss-glass-border) !important;
+    color: var(--ss-glass-text-secondary) !important;
+    border-radius: 8px !important;
+}
+
+html.ss-theme-glass .fi-btn-color-gray:hover {
+    background: rgba(6, 182, 212, 0.1) !important;
+    color: var(--ss-glass-text-bright) !important;
+    border-color: var(--ss-glass-cyan) !important;
+}
+
+/* 9. Dark Command Center Dashboard Layout */
+html.ss-theme-glass .sh-glass-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+html.ss-theme-glass .sh-glass-card {
+    background: var(--ss-glass-surface);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--ss-glass-border);
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+html.ss-theme-glass .sh-glass-card:hover {
+    border-color: var(--ss-glass-border-bright);
+    box-shadow: 0 8px 32px rgba(6, 182, 212, 0.12);
+}
+
+/* 10. Futuristic Glass Compact List Pages & Thumbnails */
+html.ss-theme-glass .ss-product-cell-img-wrap,
+html.ss-theme-glass .ss-table-img-wrap {
+    border: 1px solid var(--ss-glass-border) !important;
+    background: rgba(11, 17, 32, 0.95) !important;
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.2) !important;
+    border-radius: 8px !important;
+}
+
+html.ss-theme-glass .ss-product-cell-name {
+    color: var(--ss-glass-text-bright) !important;
+    font-weight: 600 !important;
+}
+
+html.ss-theme-glass .fi-ta-row td {
+    padding-top: 0.42rem !important;
+    padding-bottom: 0.42rem !important;
+}
+
+/* 11. Futuristic Glass Vertical Right-Side Slide-Over */
+html.ss-theme-glass .fi-modal-slide-over > .fi-modal-window-ctn > .fi-modal-window {
+    background: rgba(11, 17, 32, 0.96) !important;
+    backdrop-filter: blur(24px) !important;
+    -webkit-backdrop-filter: blur(24px) !important;
+    border-left: 1px solid rgba(6, 182, 212, 0.35) !important;
+    border-radius: 12px 0 0 12px !important;
+    box-shadow: -15px 0 45px rgba(0, 0, 0, 0.75), -2px 0 20px rgba(6, 182, 212, 0.2) !important;
+}
+
+html.ss-theme-glass .fi-modal-slide-over .fi-modal-header {
+    background: rgba(7, 11, 20, 0.95) !important;
+    border-bottom: 1px solid rgba(6, 182, 212, 0.25) !important;
+    padding: 1.125rem 1.5rem !important;
+}
+
+html.ss-theme-glass .fi-modal-slide-over .fi-modal-heading {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 1.25rem !important;
+    font-weight: 700 !important;
+    color: var(--ss-glass-text-bright) !important;
+    letter-spacing: -0.01em !important;
+}
+
+html.ss-theme-glass .fi-modal-slide-over .fi-modal-footer {
+    background: rgba(7, 11, 20, 0.95) !important;
+    border-top: 1px solid rgba(6, 182, 212, 0.25) !important;
+    padding: 1rem 1.5rem !important;
+}
+
+/* Quick Links - Futuristic Glass Theme */
+html.ss-theme-glass .ss-quick-links-card {
+    background: rgba(15, 23, 42, 0.8) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border: 1px solid rgba(6, 182, 212, 0.25) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 0 16px rgba(6, 182, 212, 0.05) !important;
+}
+
+html.ss-theme-glass .ss-quick-links-header {
+    background: rgba(11, 17, 32, 0.85) !important;
+    border-bottom: 1px solid rgba(6, 182, 212, 0.2) !important;
+}
+
+html.ss-theme-glass .ss-quick-links-icon-badge {
+    background: rgba(6, 182, 212, 0.15) !important;
+    border: 1px solid rgba(6, 182, 212, 0.35) !important;
+    color: var(--ss-glass-cyan, #06B6D4) !important;
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.2) !important;
+}
+
+html.ss-theme-glass .ss-quick-links-title {
+    color: var(--ss-glass-text-bright, #F8FAFC) !important;
+    letter-spacing: 0.02em;
+}
+
+html.ss-theme-glass .ss-quick-links-count-pill {
+    background: rgba(6, 182, 212, 0.15) !important;
+    border: 1px solid rgba(6, 182, 212, 0.3) !important;
+    color: var(--ss-glass-cyan-light, #22D3EE) !important;
+}
+
+html.ss-theme-glass .ss-quick-links-subtitle {
+    color: var(--ss-glass-text-muted, #94A3B8) !important;
+}
+
+html.ss-theme-glass .ss-quick-links-toggle-btn {
+    background: rgba(15, 23, 42, 0.8) !important;
+    border: 1px solid rgba(6, 182, 212, 0.3) !important;
+    color: var(--ss-glass-text-secondary, #E2E8F0) !important;
+}
+
+html.ss-theme-glass .ss-quick-links-toggle-btn:hover {
+    background: rgba(6, 182, 212, 0.2) !important;
+    color: var(--ss-glass-cyan-light, #22D3EE) !important;
+    border-color: var(--ss-glass-cyan, #06B6D4) !important;
+    box-shadow: 0 0 12px rgba(6, 182, 212, 0.25) !important;
+}
+
+html.ss-theme-glass .ss-quick-link-tile {
+    background: rgba(11, 17, 32, 0.75) !important;
+    border: 1px solid rgba(6, 182, 212, 0.2) !important;
+}
+
+html.ss-theme-glass .ss-quick-link-tile:hover {
+    background: rgba(15, 23, 42, 0.95) !important;
+    border-color: var(--ss-glass-cyan, #06B6D4) !important;
+    box-shadow: 0 0 18px rgba(6, 182, 212, 0.25) !important;
+}
+
+html.ss-theme-glass .ss-quick-link-tile .ss-ql-tile-icon {
+    background: rgba(6, 182, 212, 0.12) !important;
+    color: var(--ss-glass-cyan, #06B6D4) !important;
+    border: 1px solid rgba(6, 182, 212, 0.2) !important;
+}
+
+html.ss-theme-glass .ss-quick-link-tile .ss-ql-name {
+    color: var(--ss-glass-text-bright, #F8FAFC) !important;
+}
+
+html.ss-theme-glass .ss-quick-link-tile:hover .ss-ql-name {
+    color: var(--ss-glass-cyan-light, #22D3EE) !important;
+}
+
+html.ss-theme-glass .ss-quick-link-tile .ss-ql-status-text {
+    color: var(--ss-glass-text-muted, #94A3B8) !important;
+}
+
+html.ss-theme-glass .ss-quick-link-tile .ss-ql-arrow {
+    color: rgba(6, 182, 212, 0.5) !important;
+}
+
+html.ss-theme-glass .ss-quick-link-tile:hover .ss-ql-arrow {
+    color: var(--ss-glass-cyan-light, #22D3EE) !important;
+}
+
+/* Top Form Actions Bar - Futuristic Glass */
+html.ss-theme-glass form.fi-sc-form > .fi-sc:last-child {
+    background: rgba(15, 23, 42, 0.88) !important;
+    border: 1px solid rgba(6, 182, 212, 0.3) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.45), 0 0 15px rgba(6, 182, 212, 0.12) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+}

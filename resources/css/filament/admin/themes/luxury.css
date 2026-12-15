@@ -1,0 +1,588 @@
+/* ==========================================================
+   TEMPLATE 1: MONOCHROME & FOREST LIME STUDIO (SHESTYLE / LUXURY)
+   High-Contrast Women's Accessories Private Admin Studio
+   Pure Black Nav, Crisp White Surfaces, Forest Green & Lime Accents
+   ========================================================== */
+
+:root {
+    --ss-luxury-plum: #000000;
+    --ss-luxury-plum-dark: #0A0A0A;
+    --ss-luxury-rose: #1F4D1A;
+    --ss-luxury-rose-light: #2A6423;
+    --ss-luxury-rose-pale: #F0FDF4;
+    --ss-luxury-pearl: #F7F7F7;
+    --ss-luxury-surface: #FFFFFF;
+    --ss-luxury-border: #E5E5E5;
+    --ss-luxury-text-dark: #111111;
+    --ss-luxury-text-muted: #6B7280;
+    --ss-luxury-text-nav: #F4F4F5;
+    --ss-brand-blue: #111111;
+    --ss-brand-yellow: #A3E635;
+}
+
+/* 1. Global Shell & Canvas */
+html.ss-theme-shestyle .fi-body,
+html.ss-theme-luxury .fi-body,
+body.ss-theme-shestyle.fi-body,
+body.ss-theme-luxury.fi-body {
+    background-color: var(--ss-luxury-pearl) !important;
+    color: var(--ss-luxury-text-dark) !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 2. Spacious Fixed Vertical Sidebar */
+html.ss-theme-shestyle .fi-sidebar,
+html.ss-theme-luxury .fi-sidebar,
+body.ss-theme-shestyle .fi-sidebar,
+body.ss-theme-luxury .fi-sidebar {
+    background: linear-gradient(180deg, #000000 0%, #0A0A0A 100%) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.25) !important;
+}
+
+html.ss-theme-shestyle .fi-sidebar.fi-sidebar-open,
+html.ss-theme-luxury .fi-sidebar.fi-sidebar-open,
+body.ss-theme-shestyle .fi-sidebar.fi-sidebar-open,
+body.ss-theme-luxury .fi-sidebar.fi-sidebar-open {
+    width: 15rem !important;
+}
+
+html.ss-theme-shestyle .fi-sidebar:not(.fi-sidebar-open),
+html.ss-theme-luxury .fi-sidebar:not(.fi-sidebar-open),
+body.ss-theme-shestyle .fi-sidebar:not(.fi-sidebar-open),
+body.ss-theme-luxury .fi-sidebar:not(.fi-sidebar-open) {
+    width: 5rem !important;
+    min-width: 5rem !important;
+    max-width: 5rem !important;
+}
+
+html.ss-theme-shestyle .fi-sidebar-header,
+html.ss-theme-luxury .fi-sidebar-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+    padding: 1.25rem 1.25rem !important;
+    background: rgba(0, 0, 0, 0.12) !important;
+}
+
+html.ss-theme-shestyle .fi-sidebar-nav,
+html.ss-theme-luxury .fi-sidebar-nav {
+    padding: 1rem 0.75rem 2rem !important;
+}
+
+html.ss-theme-shestyle .fi-sidebar-group-label,
+html.ss-theme-luxury .fi-sidebar-group-label {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 0.6875rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.14em !important;
+    text-transform: uppercase !important;
+    color: #94A3B8 !important;
+    padding-inline: 0.75rem !important;
+    margin-top: 1rem !important;
+    margin-bottom: 0.35rem !important;
+}
+
+html.ss-theme-shestyle .fi-sidebar-item-btn,
+html.ss-theme-luxury .fi-sidebar-item-btn {
+    border-radius: 12px !important;
+    margin-inline: 0.25rem !important;
+    padding: 0.625rem 0.875rem !important;
+    color: var(--ss-luxury-text-nav) !important;
+    font-size: 0.84rem !important;
+    font-weight: 500 !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+html.ss-theme-shestyle .fi-sidebar-item-label,
+html.ss-theme-luxury .fi-sidebar-item-label {
+    color: var(--ss-luxury-text-nav) !important;
+    font-size: 0.84rem !important;
+}
+
+html.ss-theme-shestyle .fi-sidebar-item-btn:hover,
+html.ss-theme-luxury .fi-sidebar-item-btn:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #FFFFFF !important;
+    transform: translateX(2px);
+}
+
+/* Active Navigation Item (Forest Green & Lime Accent Pill) */
+html.ss-theme-shestyle .fi-sidebar-item.fi-active .fi-sidebar-item-btn,
+html.ss-theme-luxury .fi-sidebar-item.fi-active .fi-sidebar-item-btn {
+    background: linear-gradient(135deg, #1F4D1A 0%, #265E20 100%) !important;
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+    border-left: 3px solid #A3E635 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 16px rgba(31, 77, 26, 0.4) !important;
+}
+
+html.ss-theme-shestyle .fi-sidebar-item.fi-active .fi-sidebar-item-icon,
+html.ss-theme-luxury .fi-sidebar-item.fi-active .fi-sidebar-item-icon,
+html.ss-theme-shestyle .fi-sidebar-item.fi-active .fi-sidebar-item-label,
+html.ss-theme-luxury .fi-sidebar-item.fi-active .fi-sidebar-item-label {
+    color: #FFFFFF !important;
+}
+
+/* 3. Refined Topbar */
+html.ss-theme-shestyle .fi-topbar,
+html.ss-theme-luxury .fi-topbar {
+    background: #FFFFFF !important;
+    border-bottom: 1px solid var(--ss-luxury-border) !important;
+    box-shadow: 0 2px 10px rgba(50, 14, 30, 0.03) !important;
+}
+
+html.ss-theme-shestyle .fi-topbar-item,
+html.ss-theme-luxury .fi-topbar-item,
+html.ss-theme-shestyle .ss-page-title-parent,
+html.ss-theme-luxury .ss-page-title-parent,
+html.ss-theme-shestyle .ss-page-title-current,
+html.ss-theme-luxury .ss-page-title-current {
+    color: var(--ss-luxury-text-dark) !important;
+}
+
+/* 4. Page Headers & Typography */
+html.ss-theme-shestyle .fi-header-heading,
+html.ss-theme-luxury .fi-header-heading {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 1.875rem !important;
+    font-weight: 700 !important;
+    color: var(--ss-luxury-text-dark) !important;
+    letter-spacing: -0.01em !important;
+}
+
+html.ss-theme-shestyle .fi-header-subheading,
+html.ss-theme-luxury .fi-header-subheading {
+    color: var(--ss-luxury-text-muted) !important;
+    font-size: 0.875rem !important;
+}
+
+html.ss-theme-shestyle .fi-breadcrumbs-item-label,
+html.ss-theme-luxury .fi-breadcrumbs-item-label {
+    color: var(--ss-luxury-text-muted) !important;
+}
+
+html.ss-theme-shestyle .fi-breadcrumbs-item:last-child .fi-breadcrumbs-item-label,
+html.ss-theme-luxury .fi-breadcrumbs-item:last-child .fi-breadcrumbs-item-label {
+    color: var(--ss-luxury-rose) !important;
+    font-weight: 600 !important;
+}
+
+/* 5. Tables & Resource Cards */
+html.ss-theme-shestyle .fi-ta-ctn,
+html.ss-theme-luxury .fi-ta-ctn {
+    background: var(--ss-luxury-surface) !important;
+    border: 1px solid var(--ss-luxury-border) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 4px 20px rgba(50, 14, 30, 0.035) !important;
+    overflow: hidden !important;
+}
+
+html.ss-theme-shestyle .fi-ta-header-ctn,
+html.ss-theme-luxury .fi-ta-header-ctn {
+    background: #FFFDFC !important;
+    border-bottom: 1px solid var(--ss-luxury-border) !important;
+    padding: 0.875rem 1.125rem !important;
+}
+
+html.ss-theme-shestyle .fi-ta-search-field input,
+html.ss-theme-luxury .fi-ta-search-field input {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ss-luxury-border) !important;
+    color: var(--ss-luxury-text-dark) !important;
+    border-radius: 10px !important;
+}
+
+html.ss-theme-shestyle .fi-ta-header-cell,
+html.ss-theme-luxury .fi-ta-header-cell {
+    background: #F1F5F9 !important;
+    color: #334155 !important;
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.06em !important;
+    padding: 0.875rem 1.125rem !important;
+    border-bottom: 1px solid var(--ss-luxury-border) !important;
+}
+
+html.ss-theme-shestyle .fi-ta-header-cell-label,
+html.ss-theme-luxury .fi-ta-header-cell-label,
+html.ss-theme-shestyle .fi-ta-header-cell-label span,
+html.ss-theme-luxury .fi-ta-header-cell-label span {
+    color: #334155 !important;
+}
+
+html.ss-theme-shestyle .fi-ta-row:hover,
+html.ss-theme-luxury .fi-ta-row:hover {
+    background-color: #F8FAFC !important;
+}
+
+/* ALL CELL TEXT - DEEP PLUM HIGH CONTRAST */
+html.ss-theme-shestyle .fi-ta-cell,
+html.ss-theme-luxury .fi-ta-cell,
+html.ss-theme-shestyle .fi-ta-cell .fi-ta-text,
+html.ss-theme-luxury .fi-ta-cell .fi-ta-text,
+html.ss-theme-shestyle .fi-ta-cell .fi-ta-text-item,
+html.ss-theme-luxury .fi-ta-cell .fi-ta-text-item,
+html.ss-theme-shestyle .fi-ta-cell .fi-ta-text-item-label,
+html.ss-theme-luxury .fi-ta-cell .fi-ta-text-item-label,
+html.ss-theme-shestyle .fi-ta-cell .fi-ta-col,
+html.ss-theme-luxury .fi-ta-cell .fi-ta-col,
+html.ss-theme-shestyle .fi-ta-cell a,
+html.ss-theme-luxury .fi-ta-cell a,
+html.ss-theme-shestyle .fi-ta-cell span,
+html.ss-theme-luxury .fi-ta-cell span,
+html.ss-theme-shestyle .fi-ta-cell div,
+html.ss-theme-luxury .fi-ta-cell div {
+    padding-top: 0.4rem;
+    padding-bottom: 0.4rem;
+    color: var(--ss-luxury-text-dark) !important;
+    font-size: 0.84rem !important;
+}
+
+html.ss-theme-shestyle .fi-ta-cell-number,
+html.ss-theme-luxury .fi-ta-cell-number,
+html.ss-theme-shestyle .fi-ta-cell-total-minor,
+html.ss-theme-luxury .fi-ta-cell-total-minor {
+    font-weight: 600 !important;
+    color: var(--ss-luxury-rose) !important;
+}
+
+html.ss-theme-shestyle .fi-pagination,
+html.ss-theme-luxury .fi-pagination,
+html.ss-theme-shestyle .fi-pagination-overview,
+html.ss-theme-luxury .fi-pagination-overview {
+    color: var(--ss-luxury-text-muted) !important;
+}
+
+html.ss-theme-shestyle .fi-pagination-item-btn,
+html.ss-theme-luxury .fi-pagination-item-btn {
+    border-radius: 8px !important;
+    border-color: var(--ss-luxury-border) !important;
+    color: var(--ss-luxury-text-dark) !important;
+}
+
+/* 6. Form Inputs & Selects */
+html.ss-theme-shestyle .fi-fo-field-wrp-label span,
+html.ss-theme-luxury .fi-fo-field-wrp-label span {
+    color: var(--ss-luxury-text-dark) !important;
+    font-weight: 600 !important;
+}
+
+html.ss-theme-shestyle .fi-input-wrp,
+html.ss-theme-luxury .fi-input-wrp {
+    border-radius: 12px !important;
+    border: 1px solid var(--ss-luxury-border) !important;
+    background-color: #FFFFFF !important;
+    color: var(--ss-luxury-text-dark) !important;
+    box-shadow: 0 1px 3px rgba(50, 14, 30, 0.03) !important;
+}
+
+html.ss-theme-shestyle .fi-input-wrp input,
+html.ss-theme-luxury .fi-input-wrp input,
+html.ss-theme-shestyle .fi-input-wrp textarea,
+html.ss-theme-luxury .fi-input-wrp textarea {
+    color: var(--ss-luxury-text-dark) !important;
+}
+
+html.ss-theme-shestyle .fi-input-wrp:focus-within,
+html.ss-theme-luxury .fi-input-wrp:focus-within {
+    border-color: var(--ss-luxury-rose) !important;
+    box-shadow: 0 0 0 3px rgba(196, 30, 94, 0.15) !important;
+}
+
+/* 7. Floating Centered Modals & Dialogs */
+html.ss-theme-shestyle .fi-modal:not(.fi-modal-slide-over) > .fi-modal-window-ctn,
+html.ss-theme-luxury .fi-modal:not(.fi-modal-slide-over) > .fi-modal-window-ctn {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 1.5rem !important;
+}
+
+html.ss-theme-shestyle .fi-modal:not(.fi-modal-slide-over) > .fi-modal-window-ctn > .fi-modal-window,
+html.ss-theme-luxury .fi-modal:not(.fi-modal-slide-over) > .fi-modal-window-ctn > .fi-modal-window {
+    margin: auto !important;
+    max-height: 90dvh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    border-radius: 18px !important;
+    border: 1px solid var(--ss-luxury-border, #E5E5E5) !important;
+    background: var(--ss-luxury-surface, #FFFFFF) !important;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18) !important;
+    overflow: hidden !important;
+}
+
+html.ss-theme-shestyle .fi-modal:not(.fi-modal-slide-over) .fi-modal-header,
+html.ss-theme-luxury .fi-modal:not(.fi-modal-slide-over) .fi-modal-header {
+    flex-shrink: 0 !important;
+    background: #FAFAFA !important;
+    border-bottom: 1px solid #E5E5E5 !important;
+    padding: 1.25rem 1.5rem !important;
+}
+
+html.ss-theme-shestyle .fi-modal:not(.fi-modal-slide-over) .fi-modal-heading,
+html.ss-theme-luxury .fi-modal:not(.fi-modal-slide-over) .fi-modal-heading {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+    color: var(--ss-luxury-text-dark, #111111) !important;
+}
+
+html.ss-theme-shestyle .fi-modal:not(.fi-modal-slide-over) .fi-modal-content,
+html.ss-theme-luxury .fi-modal:not(.fi-modal-slide-over) .fi-modal-content {
+    flex: 1 1 auto !important;
+    overflow-y: auto !important;
+    padding: 1.5rem !important;
+}
+
+html.ss-theme-shestyle .fi-modal:not(.fi-modal-slide-over) .fi-modal-footer,
+html.ss-theme-luxury .fi-modal:not(.fi-modal-slide-over) .fi-modal-footer {
+    flex-shrink: 0 !important;
+    background: #FAFAFA !important;
+    border-top: 1px solid #E5E5E5 !important;
+    padding: 1rem 1.5rem !important;
+}
+
+html.ss-theme-shestyle .fi-modal .fi-modal-footer .fi-btn-color-primary,
+html.ss-theme-luxury .fi-modal .fi-modal-footer .fi-btn-color-primary,
+html.ss-theme-shestyle .fi-modal .fi-modal-footer .fi-btn.fi-color-primary,
+html.ss-theme-luxury .fi-modal .fi-modal-footer .fi-btn.fi-color-primary {
+    background: #111111 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #000000 !important;
+    opacity: 1 !important;
+}
+
+html.ss-theme-shestyle .fi-modal .fi-modal-footer .fi-btn-color-primary:hover,
+html.ss-theme-luxury .fi-modal .fi-modal-footer .fi-btn-color-primary:hover,
+html.ss-theme-shestyle .fi-modal .fi-modal-footer .fi-btn.fi-color-primary:hover,
+html.ss-theme-luxury .fi-modal .fi-modal-footer .fi-btn.fi-color-primary:hover {
+    background: #1F4D1A !important;
+    border-color: #1F4D1A !important;
+}
+
+html.ss-theme-shestyle .fi-modal-description,
+html.ss-theme-luxury .fi-modal-description {
+    color: var(--ss-luxury-text-muted) !important;
+    font-size: 0.8125rem !important;
+    margin-top: 0.25rem !important;
+}
+
+/* 8. Action Buttons (Monochrome Black & Forest Hover) */
+html.ss-theme-shestyle .fi-btn-color-primary,
+html.ss-theme-luxury .fi-btn-color-primary,
+html.ss-theme-shestyle .fi-btn.fi-color-primary,
+html.ss-theme-luxury .fi-btn.fi-color-primary,
+html.ss-theme-shestyle .ss-hdr-btn-pink,
+html.ss-theme-luxury .ss-hdr-btn-pink {
+    background: linear-gradient(135deg, #111111 0%, #27272A 100%) !important;
+    color: #FFFFFF !important;
+    border-radius: 8px !important;
+    border: 1px solid #000000 !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2) !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease !important;
+}
+
+html.ss-theme-shestyle .fi-btn-color-primary:hover,
+html.ss-theme-luxury .fi-btn-color-primary:hover,
+html.ss-theme-shestyle .fi-btn.fi-color-primary:hover,
+html.ss-theme-luxury .fi-btn.fi-color-primary:hover,
+html.ss-theme-shestyle .ss-hdr-btn-pink:hover,
+html.ss-theme-luxury .ss-hdr-btn-pink:hover {
+    background: linear-gradient(135deg, #1F4D1A 0%, #265E20 100%) !important;
+    border-color: #1F4D1A !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 18px rgba(31, 77, 26, 0.3) !important;
+}
+
+/* 9. Luxury Dashboard Styling */
+html.ss-theme-shestyle .sh-luxury-dashboard,
+html.ss-theme-luxury .sh-luxury-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+html.ss-theme-shestyle .sh-luxury-hero,
+html.ss-theme-luxury .sh-luxury-hero {
+    position: relative;
+    border-radius: 24px;
+    padding: 2.25rem 2.5rem;
+    background: linear-gradient(135deg, #000000 0%, #141414 60%, #1F4D1A 100%) !important;
+    color: #FFFFFF;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+html.ss-theme-shestyle .sh-luxury-hero h1,
+html.ss-theme-luxury .sh-luxury-hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #FFFFFF;
+}
+
+html.ss-theme-shestyle .sh-luxury-card,
+html.ss-theme-luxury .sh-luxury-card {
+    background: var(--ss-luxury-surface);
+    border: 1px solid var(--ss-luxury-border);
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* 10. Luxury Compact List Pages & Thumbnails */
+html.ss-theme-shestyle .ss-product-cell-img-wrap,
+html.ss-theme-luxury .ss-product-cell-img-wrap,
+html.ss-theme-shestyle .ss-table-img-wrap,
+html.ss-theme-luxury .ss-table-img-wrap {
+    border: 1px solid rgba(31, 77, 26, 0.2) !important;
+    background: #F5F5F5 !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05) !important;
+    border-radius: 8px !important;
+}
+
+html.ss-theme-shestyle .ss-product-cell-name,
+html.ss-theme-luxury .ss-product-cell-name {
+    color: var(--ss-luxury-text-dark) !important;
+    font-weight: 600 !important;
+}
+
+html.ss-theme-shestyle .fi-ta-row td,
+html.ss-theme-luxury .fi-ta-row td {
+    padding-top: 0.45rem !important;
+    padding-bottom: 0.45rem !important;
+}
+
+/* 11. Luxury Vertical Right-Side Slide-Over */
+html.ss-theme-shestyle .fi-modal-slide-over > .fi-modal-window-ctn > .fi-modal-window,
+html.ss-theme-luxury .fi-modal-slide-over > .fi-modal-window-ctn > .fi-modal-window {
+    background: #FFFFFF !important;
+    border-left: 1px solid #E5E5E5 !important;
+    border-radius: 20px 0 0 20px !important;
+    box-shadow: -12px 0 40px rgba(0, 0, 0, 0.12) !important;
+}
+
+html.ss-theme-shestyle .fi-modal-slide-over .fi-modal-header,
+html.ss-theme-luxury .fi-modal-slide-over .fi-modal-header {
+    background: #F7F7F7 !important;
+    border-bottom: 1px solid #E5E5E5 !important;
+    padding: 1.25rem 1.75rem !important;
+}
+
+html.ss-theme-shestyle .fi-modal-slide-over .fi-modal-heading,
+html.ss-theme-luxury .fi-modal-slide-over .fi-modal-heading {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 1.35rem !important;
+    font-weight: 700 !important;
+    color: var(--ss-luxury-text-dark) !important;
+}
+
+html.ss-theme-shestyle .fi-modal-slide-over .fi-modal-footer,
+html.ss-theme-luxury .fi-modal-slide-over .fi-modal-footer {
+    background: #F7F7F7 !important;
+    border-top: 1px solid #E5E5E5 !important;
+    padding: 1rem 1.75rem !important;
+}
+
+/* Quick Links - Luxury Boutique Theme */
+html.ss-theme-shestyle .ss-quick-links-card,
+html.ss-theme-luxury .ss-quick-links-card {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ss-luxury-border, #E2E8F0) !important;
+    box-shadow: 0 4px 20px -2px rgba(11, 25, 48, 0.04) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-links-header,
+html.ss-theme-luxury .ss-quick-links-header {
+    background: #FFFFFF !important;
+    border-bottom: 1px solid var(--ss-luxury-border, #E2E8F0) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-links-icon-badge,
+html.ss-theme-luxury .ss-quick-links-icon-badge {
+    background: var(--ss-luxury-rose-pale, #F0FDF4) !important;
+    color: var(--ss-luxury-rose, #1F4D1A) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-links-title,
+html.ss-theme-luxury .ss-quick-links-title {
+    color: var(--ss-luxury-text-dark, #111111) !important;
+    font-family: 'Inter', sans-serif !important;
+    letter-spacing: -0.01em;
+}
+
+html.ss-theme-shestyle .ss-quick-links-count-pill,
+html.ss-theme-luxury .ss-quick-links-count-pill {
+    background: #ECFCCB !important;
+    color: #1F4D1A !important;
+}
+
+html.ss-theme-shestyle .ss-quick-links-subtitle,
+html.ss-theme-luxury .ss-quick-links-subtitle {
+    color: var(--ss-luxury-text-muted, #6B7280) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-links-toggle-btn,
+html.ss-theme-luxury .ss-quick-links-toggle-btn {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ss-luxury-border, #E5E5E5) !important;
+    color: var(--ss-luxury-text-dark, #111111) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-links-toggle-btn:hover,
+html.ss-theme-luxury .ss-quick-links-toggle-btn:hover {
+    background: var(--ss-luxury-rose-pale, #F0FDF4) !important;
+    color: var(--ss-luxury-rose, #1F4D1A) !important;
+    border-color: var(--ss-luxury-rose, #1F4D1A) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-link-tile,
+html.ss-theme-luxury .ss-quick-link-tile {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ss-luxury-border, #E5E5E5) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-link-tile:hover,
+html.ss-theme-luxury .ss-quick-link-tile:hover {
+    background: #FFFFFF !important;
+    border-color: var(--ss-luxury-rose, #1F4D1A) !important;
+    box-shadow: 0 6px 16px rgba(31, 77, 26, 0.12) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-link-tile .ss-ql-tile-icon,
+html.ss-theme-luxury .ss-quick-link-tile .ss-ql-tile-icon {
+    background: var(--ss-luxury-rose-pale, #F0FDF4) !important;
+    color: var(--ss-luxury-rose, #1F4D1A) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-link-tile .ss-ql-name,
+html.ss-theme-luxury .ss-quick-link-tile .ss-ql-name {
+    color: var(--ss-luxury-text-dark, #111111) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-link-tile:hover .ss-ql-name,
+html.ss-theme-luxury .ss-quick-link-tile:hover .ss-ql-name {
+    color: var(--ss-luxury-rose, #1F4D1A) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-link-tile .ss-ql-status-text,
+html.ss-theme-luxury .ss-quick-link-tile .ss-ql-status-text {
+    color: var(--ss-luxury-text-muted, #6B7280) !important;
+}
+
+html.ss-theme-shestyle .ss-quick-link-tile .ss-ql-arrow,
+html.ss-theme-luxury .ss-quick-link-tile .ss-ql-arrow {
+    color: var(--ss-luxury-rose-light, #2A6423) !important;
+}
+
+/* Top Form Actions Bar - Luxury Boutique */
+html.ss-theme-shestyle form.fi-sc-form > .fi-sc:last-child,
+html.ss-theme-luxury form.fi-sc-form > .fi-sc:last-child {
+    background: rgba(255, 255, 255, 0.96) !important;
+    border: 1px solid var(--ss-luxury-border, #E5E5E5) !important;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.06) !important;
+}

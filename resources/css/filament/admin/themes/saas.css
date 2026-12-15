@@ -1,0 +1,403 @@
+/* ==========================================================
+   TEMPLATE 2: MODERN COMMERCE WORKSPACE (SAAS)
+   Professional High-Density E-commerce Operations Platform
+   Obsidian Slate Nav, Neutral Grey Surfaces, Electric Indigo Accents
+   ========================================================== */
+
+:root {
+    --ss-saas-slate-dark: #0F172A;
+    --ss-saas-slate-border: #1E293B;
+    --ss-saas-indigo: #4F46E5;
+    --ss-saas-indigo-hover: #4338CA;
+    --ss-saas-indigo-light: #EEF2FF;
+    --ss-saas-bg: #F8FAFC;
+    --ss-saas-card: #FFFFFF;
+    --ss-saas-border: #E2E8F0;
+    --ss-saas-text-dark: #0F172A;
+    --ss-saas-text-muted: #64748B;
+    --ss-saas-text-nav: #94A3B8;
+}
+
+/* 1. Global Shell & Canvas */
+html.ss-theme-saas .fi-body {
+    background-color: var(--ss-saas-bg) !important;
+    color: var(--ss-saas-text-dark) !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    letter-spacing: -0.011em;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 2. Compact Operational Left Navigation */
+html.ss-theme-saas .fi-sidebar {
+    background-color: var(--ss-saas-slate-dark) !important;
+    border-right: 1px solid var(--ss-saas-slate-border) !important;
+    box-shadow: 1px 0 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+html.ss-theme-saas .fi-sidebar.fi-sidebar-open {
+    width: 14.5rem !important;
+}
+
+html.ss-theme-saas .fi-sidebar:not(.fi-sidebar-open) {
+    width: 5rem !important;
+    min-width: 5rem !important;
+    max-width: 5rem !important;
+}
+
+html.ss-theme-saas .fi-sidebar-header {
+    border-bottom: 1px solid var(--ss-saas-slate-border) !important;
+    padding: 0.875rem 1rem !important;
+    min-height: 52px !important;
+}
+
+html.ss-theme-saas .fi-sidebar-nav {
+    padding: 0.75rem 0.5rem 1.5rem !important;
+}
+
+html.ss-theme-saas .fi-sidebar-group-label {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.6875rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #64748B !important;
+    padding-inline: 0.625rem !important;
+    margin-top: 0.875rem !important;
+    margin-bottom: 0.25rem !important;
+}
+
+html.ss-theme-saas .fi-sidebar-item-btn {
+    border-radius: 6px !important;
+    margin-inline: 0.25rem !important;
+    padding: 0.5rem 0.625rem !important;
+    color: var(--ss-saas-text-nav) !important;
+    font-size: 0.8125rem !important;
+    font-weight: 500 !important;
+    transition: background 0.15s ease, color 0.15s ease !important;
+}
+
+html.ss-theme-saas .fi-sidebar-item-label {
+    color: var(--ss-saas-text-nav) !important;
+    font-size: 0.8125rem !important;
+}
+
+html.ss-theme-saas .fi-sidebar-item-btn:hover {
+    background: rgba(255, 255, 255, 0.06) !important;
+    color: #F8FAFC !important;
+}
+
+/* Active Navigation Item (Crisp Electric Indigo Block) */
+html.ss-theme-saas .fi-sidebar-item.fi-active .fi-sidebar-item-btn {
+    background: var(--ss-saas-indigo) !important;
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+    box-shadow: 0 1px 3px rgba(79, 70, 229, 0.4) !important;
+}
+
+html.ss-theme-saas .fi-sidebar-item.fi-active .fi-sidebar-item-icon,
+html.ss-theme-saas .fi-sidebar-item.fi-active .fi-sidebar-item-label {
+    color: #FFFFFF !important;
+}
+
+/* 3. Slim Operational Topbar */
+html.ss-theme-saas .fi-topbar {
+    background: #FFFFFF !important;
+    border-bottom: 1px solid var(--ss-saas-border) !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+    min-height: 52px !important;
+}
+
+/* 4. Page Headings & Typography */
+html.ss-theme-saas .fi-header-heading {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    color: var(--ss-saas-text-dark) !important;
+    letter-spacing: -0.02em !important;
+}
+
+html.ss-theme-saas .fi-header-subheading {
+    color: var(--ss-saas-text-muted) !important;
+    font-size: 0.8125rem !important;
+}
+
+/* 5. Compact Structured Tables */
+html.ss-theme-saas .fi-ta-ctn {
+    background: var(--ss-saas-card) !important;
+    border: 1px solid var(--ss-saas-border) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+    overflow: hidden !important;
+}
+
+html.ss-theme-saas .fi-ta-header-ctn {
+    background: #F8FAFC !important;
+    border-bottom: 1px solid var(--ss-saas-border) !important;
+    padding: 0.75rem 1rem !important;
+}
+
+html.ss-theme-saas .fi-ta-search-field input,
+html.ss-theme-saas .fi-global-search-field input {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ss-saas-border) !important;
+    color: var(--ss-saas-text-dark) !important;
+    border-radius: 6px !important;
+    padding: 0.45rem 0.75rem !important;
+    font-size: 0.8125rem !important;
+}
+
+html.ss-theme-saas .fi-ta-search-field input::placeholder,
+html.ss-theme-saas .fi-global-search-field input::placeholder {
+    color: var(--ss-saas-text-muted) !important;
+}
+
+html.ss-theme-saas .fi-ta-header-cell {
+    background: #F1F5F9 !important;
+    color: #334155 !important;
+    font-size: 0.6875rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    padding: 0.625rem 0.875rem !important;
+    border-bottom: 1px solid var(--ss-saas-border) !important;
+}
+
+html.ss-theme-saas .fi-ta-header-cell-label,
+html.ss-theme-saas .fi-ta-header-cell-label span {
+    color: #334155 !important;
+}
+
+html.ss-theme-saas .fi-ta-row:hover {
+    background-color: #F8FAFC !important;
+}
+
+html.ss-theme-saas .fi-ta-cell,
+html.ss-theme-saas .fi-ta-cell .fi-ta-text,
+html.ss-theme-saas .fi-ta-cell .fi-ta-text-item,
+html.ss-theme-saas .fi-ta-cell .fi-ta-text-item-label,
+html.ss-theme-saas .fi-ta-cell .fi-ta-col,
+html.ss-theme-saas .fi-ta-cell a,
+html.ss-theme-saas .fi-ta-cell span,
+html.ss-theme-saas .fi-ta-cell div {
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+    color: var(--ss-saas-text-dark) !important;
+    font-size: 0.8125rem !important;
+}
+
+html.ss-theme-saas .fi-ta-cell-number,
+html.ss-theme-saas .fi-ta-cell-total-minor {
+    font-weight: 600 !important;
+    color: var(--ss-saas-indigo) !important;
+}
+
+html.ss-theme-saas .fi-pagination,
+html.ss-theme-saas .fi-pagination-overview,
+html.ss-theme-saas .fi-pagination-overview span {
+    color: var(--ss-saas-text-muted) !important;
+}
+
+/* 6. Form Inputs & Selects */
+html.ss-theme-saas .fi-input-wrp {
+    border-radius: 6px !important;
+    border-color: var(--ss-saas-border) !important;
+    background-color: #FFFFFF !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.ss-theme-saas .fi-input-wrp:focus-within {
+    border-color: var(--ss-saas-indigo) !important;
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2) !important;
+}
+
+/* 7. Compact Structured Modals & Dialogs */
+html.ss-theme-saas .fi-modal-window {
+    border-radius: 8px !important;
+    border: 1px solid var(--ss-saas-border) !important;
+    background: #FFFFFF !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+}
+
+html.ss-theme-saas .fi-modal-header {
+    border-bottom: 1px solid var(--ss-saas-border) !important;
+    padding: 1rem 1.25rem !important;
+    background: #F8FAFC !important;
+}
+
+html.ss-theme-saas .fi-modal-heading {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 1.125rem !important;
+    font-weight: 600 !important;
+    color: var(--ss-saas-text-dark) !important;
+}
+
+/* 8. Functional Buttons */
+html.ss-theme-saas .fi-btn-color-primary {
+    background: var(--ss-saas-indigo) !important;
+    color: #FFFFFF !important;
+    border-radius: 6px !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08) !important;
+    font-weight: 600 !important;
+    font-size: 0.8125rem !important;
+    padding: 0.5rem 0.875rem !important;
+}
+
+html.ss-theme-saas .fi-btn-color-primary:hover {
+    background: var(--ss-saas-indigo-hover) !important;
+}
+
+/* 9. SaaS Operational Dashboard Layout */
+html.ss-theme-saas .sh-saas-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+html.ss-theme-saas .sh-saas-metric-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    background: #FFFFFF;
+    padding: 1rem 1.25rem;
+    border-radius: 8px;
+    border: 1px solid var(--ss-saas-border);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+html.ss-theme-saas .sh-saas-card {
+    background: #FFFFFF;
+    border: 1px solid var(--ss-saas-border);
+    border-radius: 8px;
+    padding: 1.25rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+/* 10. SaaS High-Density Compact List Pages & Thumbnails */
+html.ss-theme-saas .ss-product-cell-img-wrap,
+html.ss-theme-saas .ss-table-img-wrap {
+    border: 1px solid var(--ss-saas-border) !important;
+    background: #F8FAFC !important;
+    border-radius: 6px !important;
+}
+
+html.ss-theme-saas .ss-product-cell-name {
+    color: var(--ss-saas-text-dark) !important;
+    font-weight: 600 !important;
+}
+
+html.ss-theme-saas .fi-ta-row td {
+    padding-top: 0.38rem !important;
+    padding-bottom: 0.38rem !important;
+}
+
+/* 11. SaaS Vertical Right-Side Slide-Over */
+html.ss-theme-saas .fi-modal-slide-over > .fi-modal-window-ctn > .fi-modal-window {
+    background: #FFFFFF !important;
+    border-left: 1px solid var(--ss-saas-border) !important;
+    border-radius: 8px 0 0 8px !important;
+    box-shadow: -10px 0 35px rgba(0, 0, 0, 0.08) !important;
+}
+
+html.ss-theme-saas .fi-modal-slide-over .fi-modal-header {
+    background: #F8FAFC !important;
+    border-bottom: 1px solid var(--ss-saas-border) !important;
+    padding: 1rem 1.5rem !important;
+}
+
+html.ss-theme-saas .fi-modal-slide-over .fi-modal-heading {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 1.15rem !important;
+    font-weight: 600 !important;
+    color: var(--ss-saas-text-dark) !important;
+}
+
+html.ss-theme-saas .fi-modal-slide-over .fi-modal-footer {
+    background: #F8FAFC !important;
+    border-top: 1px solid var(--ss-saas-border) !important;
+    padding: 0.875rem 1.5rem !important;
+}
+
+/* Quick Links - Modern SaaS Theme */
+html.ss-theme-saas .ss-quick-links-card {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ss-saas-border, #E2E8F0) !important;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.ss-theme-saas .ss-quick-links-header {
+    background: #FFFFFF !important;
+    border-bottom: 1px solid var(--ss-saas-border, #E2E8F0) !important;
+}
+
+html.ss-theme-saas .ss-quick-links-icon-badge {
+    background: var(--ss-saas-indigo-light, #EEF2FF) !important;
+    color: var(--ss-saas-indigo, #4F46E5) !important;
+}
+
+html.ss-theme-saas .ss-quick-links-title {
+    color: var(--ss-saas-text-dark, #0F172A) !important;
+}
+
+html.ss-theme-saas .ss-quick-links-count-pill {
+    background: var(--ss-saas-indigo-light, #EEF2FF) !important;
+    color: var(--ss-saas-indigo, #4F46E5) !important;
+}
+
+html.ss-theme-saas .ss-quick-links-subtitle {
+    color: var(--ss-saas-text-muted, #64748B) !important;
+}
+
+html.ss-theme-saas .ss-quick-links-toggle-btn {
+    background: #F8FAFC !important;
+    border: 1px solid var(--ss-saas-border, #E2E8F0) !important;
+    color: var(--ss-saas-text-dark, #0F172A) !important;
+}
+
+html.ss-theme-saas .ss-quick-links-toggle-btn:hover {
+    background: var(--ss-saas-indigo-light, #EEF2FF) !important;
+    color: var(--ss-saas-indigo, #4F46E5) !important;
+    border-color: var(--ss-saas-indigo, #4F46E5) !important;
+}
+
+html.ss-theme-saas .ss-quick-link-tile {
+    background: #F8FAFC !important;
+    border: 1px solid var(--ss-saas-border, #E2E8F0) !important;
+}
+
+html.ss-theme-saas .ss-quick-link-tile:hover {
+    background: #FFFFFF !important;
+    border-color: var(--ss-saas-indigo, #4F46E5) !important;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.08) !important;
+}
+
+html.ss-theme-saas .ss-quick-link-tile .ss-ql-tile-icon {
+    background: var(--ss-saas-indigo-light, #EEF2FF) !important;
+    color: var(--ss-saas-indigo, #4F46E5) !important;
+}
+
+html.ss-theme-saas .ss-quick-link-tile .ss-ql-name {
+    color: var(--ss-saas-text-dark, #0F172A) !important;
+}
+
+html.ss-theme-saas .ss-quick-link-tile:hover .ss-ql-name {
+    color: var(--ss-saas-indigo, #4F46E5) !important;
+}
+
+html.ss-theme-saas .ss-quick-link-tile .ss-ql-status-text {
+    color: var(--ss-saas-text-muted, #64748B) !important;
+}
+
+html.ss-theme-saas .ss-quick-link-tile .ss-ql-arrow {
+    color: #94A3B8 !important;
+}
+
+html.ss-theme-saas .ss-quick-link-tile:hover .ss-ql-arrow {
+    color: var(--ss-saas-indigo, #4F46E5) !important;
+}
+
+/* Top Form Actions Bar - Modern SaaS */
+html.ss-theme-saas form.fi-sc-form > .fi-sc:last-child {
+    background: rgba(255, 255, 255, 0.96) !important;
+    border: 1px solid var(--ss-saas-border, #E2E8F0) !important;
+    box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.06) !important;
+}
